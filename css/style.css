@@ -1,0 +1,10 @@
+#cat {
+    border: 20;
+    border-style:dotted;
+    border-color: red;
+}
+
+p {
+    font-size: 30px;
+    color: rgb(46, 129, 14);
+}
